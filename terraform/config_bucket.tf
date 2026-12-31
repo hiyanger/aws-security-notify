@@ -2,7 +2,7 @@
 resource "aws_s3_bucket" "config" {
   bucket_prefix = "${var.name_prefix}-config-"
 
-  # 学習用: 記録が残っていても terraform destroy で消せるようにする
+  # 記録が残っていても terraform destroy で消せるようにする
   force_destroy = true
 }
 

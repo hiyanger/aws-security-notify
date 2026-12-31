@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# バケット名にアカウントIDが入るため、各自の環境で用意する
+backend.hcl
+# .terraform.lock.hcl はproviderを固定するためコミットする
+
+# 秘密情報
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# その他
+.DS_Store

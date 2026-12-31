@@ -7,13 +7,13 @@ AWSのセキュリティ検知をSecurity Hub CSPMに集め、Slackへ通知す�
 
 ```mermaid
 flowchart LR
-  config["① AWS Config<br>設定の記録"] --> hub
-  gd["① GuardDuty<br>不審な動き"] --> hub
-  insp["① Inspector<br>ECRの脆弱性"] --> hub
-  hub["① Security Hub CSPM<br>設定チェックと集約"] --> rule["② EventBridge<br>ルール"]
-  rule --> sns["② SNS"]
-  sns --> q["② Amazon Q Developer<br>（旧AWS Chatbot）"]
-  q --> slack["② Slack"]
+  config["AWS Config<br>設定の記録"] --> hub
+  gd["GuardDuty<br>不審な動き"] --> hub
+  insp["Inspector<br>ECRの脆弱性"] --> hub
+  hub["Security Hub CSPM<br>設定チェックと集約"] --> rule["EventBridge<br>ルール"]
+  rule --> sns["SNS"]
+  sns --> q["Amazon Q Developer<br>（旧AWS Chatbot）"]
+  q --> slack["Slack"]
 ```
 
 ## 通知する条件
